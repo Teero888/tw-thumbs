@@ -1710,6 +1710,15 @@
     "points": 21
   },
   {
+    "name": "Inferno",
+    "repo": "ddnet",
+    "map_path": "types/brutal/maps/Inferno.map",
+    "thumbnail_path": "ddnet/Inferno.png",
+    "type": "Brutal",
+    "difficulty": 4,
+    "points": 27
+  },
+  {
     "name": "Intense 3.0",
     "repo": "ddnet",
     "map_path": "types/brutal/maps/Intense 3.0.map",

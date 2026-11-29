@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-28T22:03:52.939036+00:00",
+  "updated_at": "2026-11-29T05:59:31.414067+00:00",
   "resolution": "1280x720",
   "types": {
     "ddnet": [
@@ -50,10 +50,10 @@
     ]
   },
   "counts": {
-    "ddnet": 2439,
+    "ddnet": 2440,
     "unique": 644,
     "kog": 1094,
-    "total": 4177
+    "total": 4178
   },
   "maps": {
     "ddnet": [
@@ -1766,6 +1766,15 @@
         "type": "Brutal",
         "difficulty": 2,
         "points": 21
+      },
+      {
+        "name": "Inferno",
+        "repo": "ddnet",
+        "map_path": "types/brutal/maps/Inferno.map",
+        "thumbnail_path": "ddnet/Inferno.png",
+        "type": "Brutal",
+        "difficulty": 4,
+        "points": 27
       },
       {
         "name": "Intense 3.0",
