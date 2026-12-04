@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-03T12:21:21.908045+00:00",
+  "updated_at": "2026-12-04T08:46:51.855461+00:00",
   "resolution": "1280x720",
   "types": {
     "ddnet": [
@@ -51,9 +51,9 @@
   },
   "counts": {
     "ddnet": 2440,
-    "unique": 644,
+    "unique": 645,
     "kog": 1094,
-    "total": 4178
+    "total": 4179
   },
   "maps": {
     "ddnet": [
@@ -22339,6 +22339,13 @@
         "repo": "unique",
         "map_path": "maps/cotd_abridged.map",
         "thumbnail_path": "unique/cotd_abridged.png",
+        "category": "Middle"
+      },
+      {
+        "name": "cotd_bits",
+        "repo": "unique",
+        "map_path": "maps/cotd_bits.map",
+        "thumbnail_path": "unique/cotd_bits.png",
         "category": "Middle"
       },
       {

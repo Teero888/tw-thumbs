@@ -22282,6 +22282,13 @@
     "category": "Middle"
   },
   {
+    "name": "cotd_bits",
+    "repo": "unique",
+    "map_path": "maps/cotd_bits.map",
+    "thumbnail_path": "unique/cotd_bits.png",
+    "category": "Middle"
+  },
+  {
     "name": "ctf1",
     "repo": "unique",
     "map_path": "maps/ctf1.map",
