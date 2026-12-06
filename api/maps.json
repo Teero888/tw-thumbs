@@ -20538,6 +20538,15 @@
     "points": 4
   },
   {
+    "name": "Revenge",
+    "repo": "ddnet",
+    "map_path": "types/solo/maps/Revenge.map",
+    "thumbnail_path": "ddnet/Revenge.png",
+    "type": "Solo",
+    "difficulty": 4,
+    "points": 16
+  },
+  {
     "name": "RockClimb",
     "repo": "ddnet",
     "map_path": "types/solo/maps/RockClimb.map",

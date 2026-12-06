@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-05T22:13:02.237219+00:00",
+  "updated_at": "2026-12-06T06:10:30.766825+00:00",
   "resolution": "1280x720",
   "types": {
     "ddnet": [
@@ -50,10 +50,10 @@
     ]
   },
   "counts": {
-    "ddnet": 2440,
+    "ddnet": 2441,
     "unique": 645,
     "kog": 1094,
-    "total": 4179
+    "total": 4180
   },
   "maps": {
     "ddnet": [
@@ -20594,6 +20594,15 @@
         "type": "Solo",
         "difficulty": 1,
         "points": 4
+      },
+      {
+        "name": "Revenge",
+        "repo": "ddnet",
+        "map_path": "types/solo/maps/Revenge.map",
+        "thumbnail_path": "ddnet/Revenge.png",
+        "type": "Solo",
+        "difficulty": 4,
+        "points": 16
       },
       {
         "name": "RockClimb",
