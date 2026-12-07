@@ -18612,6 +18612,15 @@
     "points": 4
   },
   {
+    "name": "Celeste",
+    "repo": "ddnet",
+    "map_path": "types/solo/maps/Celeste.map",
+    "thumbnail_path": "ddnet/Celeste.png",
+    "type": "Solo",
+    "difficulty": 3,
+    "points": 12
+  },
+  {
     "name": "Cequals3",
     "repo": "ddnet",
     "map_path": "types/solo/maps/Cequals3.map",

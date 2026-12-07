@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-07T01:47:51.885470+00:00",
+  "updated_at": "2026-12-07T16:44:24.571690+00:00",
   "resolution": "1280x720",
   "types": {
     "ddnet": [
@@ -50,10 +50,10 @@
     ]
   },
   "counts": {
-    "ddnet": 2441,
+    "ddnet": 2442,
     "unique": 645,
     "kog": 1094,
-    "total": 4180
+    "total": 4181
   },
   "maps": {
     "ddnet": [
@@ -18668,6 +18668,15 @@
         "type": "Solo",
         "difficulty": 1,
         "points": 4
+      },
+      {
+        "name": "Celeste",
+        "repo": "ddnet",
+        "map_path": "types/solo/maps/Celeste.map",
+        "thumbnail_path": "ddnet/Celeste.png",
+        "type": "Solo",
+        "difficulty": 3,
+        "points": 12
       },
       {
         "name": "Cequals3",
