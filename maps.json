@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-13T19:46:44.799716+00:00",
+  "updated_at": "2026-12-14T08:57:09.815554+00:00",
   "resolution": "1280x720",
   "types": {
     "ddnet": [
@@ -50,10 +50,10 @@
     ]
   },
   "counts": {
-    "ddnet": 2442,
+    "ddnet": 2443,
     "unique": 645,
     "kog": 1094,
-    "total": 4181
+    "total": 4182
   },
   "maps": {
     "ddnet": [
@@ -803,6 +803,15 @@
         "type": "Brutal",
         "difficulty": 5,
         "points": 30
+      },
+      {
+        "name": "Cosmic",
+        "repo": "ddnet",
+        "map_path": "types/brutal/maps/Cosmic.map",
+        "thumbnail_path": "ddnet/Cosmic.png",
+        "type": "Brutal",
+        "difficulty": 3,
+        "points": 24
       },
       {
         "name": "Cosyris",

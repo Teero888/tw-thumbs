@@ -747,6 +747,15 @@
     "points": 30
   },
   {
+    "name": "Cosmic",
+    "repo": "ddnet",
+    "map_path": "types/brutal/maps/Cosmic.map",
+    "thumbnail_path": "ddnet/Cosmic.png",
+    "type": "Brutal",
+    "difficulty": 3,
+    "points": 24
+  },
+  {
     "name": "Cosyris",
     "repo": "ddnet",
     "map_path": "types/brutal/maps/Cosyris.map",
