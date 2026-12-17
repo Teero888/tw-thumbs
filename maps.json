@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-17T01:20:35.318207+00:00",
+  "updated_at": "2026-12-17T11:30:31.670762+00:00",
   "resolution": "1280x720",
   "types": {
     "ddnet": [
@@ -50,10 +50,10 @@
     ]
   },
   "counts": {
-    "ddnet": 2443,
+    "ddnet": 2444,
     "unique": 645,
     "kog": 1094,
-    "total": 4182
+    "total": 4183
   },
   "maps": {
     "ddnet": [
@@ -21836,6 +21836,15 @@
         "type": "Solo",
         "difficulty": 2,
         "points": 8
+      },
+      {
+        "name": "deep space",
+        "repo": "ddnet",
+        "map_path": "types/solo/maps/deep space.map",
+        "thumbnail_path": "ddnet/deep space.png",
+        "type": "Solo",
+        "difficulty": 1,
+        "points": 4
       },
       {
         "name": "entanglement",

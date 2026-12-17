@@ -21780,6 +21780,15 @@
     "points": 8
   },
   {
+    "name": "deep space",
+    "repo": "ddnet",
+    "map_path": "types/solo/maps/deep space.map",
+    "thumbnail_path": "ddnet/deep space.png",
+    "type": "Solo",
+    "difficulty": 1,
+    "points": 4
+  },
+  {
     "name": "entanglement",
     "repo": "ddnet",
     "map_path": "types/solo/maps/entanglement.map",
