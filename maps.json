@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-20T03:55:18.089828+00:00",
+  "updated_at": "2026-12-20T10:38:48.190050+00:00",
   "resolution": "1280x720",
   "types": {
     "ddnet": [
@@ -50,10 +50,10 @@
     ]
   },
   "counts": {
-    "ddnet": 2444,
+    "ddnet": 2445,
     "unique": 645,
     "kog": 1094,
-    "total": 4183
+    "total": 4184
   },
   "maps": {
     "ddnet": [
@@ -2834,6 +2834,15 @@
         "repo": "ddnet",
         "map_path": "types/brutal/maps/Simple Down 3.map",
         "thumbnail_path": "ddnet/Simple Down 3.png",
+        "type": "Brutal",
+        "difficulty": 4,
+        "points": 27
+      },
+      {
+        "name": "Simple Down 4",
+        "repo": "ddnet",
+        "map_path": "types/brutal/maps/Simple Down 4.map",
+        "thumbnail_path": "ddnet/Simple Down 4.png",
         "type": "Brutal",
         "difficulty": 4,
         "points": 27

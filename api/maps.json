@@ -2781,6 +2781,15 @@
     "points": 27
   },
   {
+    "name": "Simple Down 4",
+    "repo": "ddnet",
+    "map_path": "types/brutal/maps/Simple Down 4.map",
+    "thumbnail_path": "ddnet/Simple Down 4.png",
+    "type": "Brutal",
+    "difficulty": 4,
+    "points": 27
+  },
+  {
     "name": "Simple Down",
     "repo": "ddnet",
     "map_path": "types/brutal/maps/Simple Down.map",
