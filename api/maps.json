@@ -9009,6 +9009,15 @@
     "points": 0
   },
   {
+    "name": "Abyssicle",
+    "repo": "ddnet",
+    "map_path": "types/event/maps/Abyssicle.map",
+    "thumbnail_path": "ddnet/Abyssicle.png",
+    "type": "Event",
+    "difficulty": 5,
+    "points": 20
+  },
+  {
     "name": "Adrenachill 5 Part 1",
     "repo": "ddnet",
     "map_path": "types/event/maps/Adrenachill 5 Part 1.map",

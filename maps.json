@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-24T05:08:46.372068+00:00",
+  "updated_at": "2026-12-24T17:06:31.015985+00:00",
   "resolution": "1280x720",
   "types": {
     "ddnet": [
@@ -50,10 +50,10 @@
     ]
   },
   "counts": {
-    "ddnet": 2445,
+    "ddnet": 2446,
     "unique": 645,
     "kog": 1094,
-    "total": 4184
+    "total": 4185
   },
   "maps": {
     "ddnet": [
@@ -9065,6 +9065,15 @@
         "type": "Event",
         "difficulty": 0,
         "points": 0
+      },
+      {
+        "name": "Abyssicle",
+        "repo": "ddnet",
+        "map_path": "types/event/maps/Abyssicle.map",
+        "thumbnail_path": "ddnet/Abyssicle.png",
+        "type": "Event",
+        "difficulty": 5,
+        "points": 20
       },
       {
         "name": "Adrenachill 5 Part 1",
