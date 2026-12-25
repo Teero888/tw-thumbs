@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-25T05:05:31.193708+00:00",
+  "updated_at": "2026-12-25T17:09:15.728558+00:00",
   "resolution": "1280x720",
   "types": {
     "ddnet": [
@@ -51,9 +51,9 @@
   },
   "counts": {
     "ddnet": 2446,
-    "unique": 645,
+    "unique": 646,
     "kog": 1094,
-    "total": 4185
+    "total": 4186
   },
   "maps": {
     "ddnet": [
@@ -25732,6 +25732,13 @@
         "repo": "unique",
         "map_path": "maps/run_pixel_red.map",
         "thumbnail_path": "unique/run_pixel_red.png",
+        "category": "Short"
+      },
+      {
+        "name": "run_precise_v2",
+        "repo": "unique",
+        "map_path": "maps/run_precise_v2.map",
+        "thumbnail_path": "unique/run_precise_v2.png",
         "category": "Short"
       },
       {

@@ -25675,6 +25675,13 @@
     "category": "Short"
   },
   {
+    "name": "run_precise_v2",
+    "repo": "unique",
+    "map_path": "maps/run_precise_v2.map",
+    "thumbnail_path": "unique/run_precise_v2.png",
+    "category": "Short"
+  },
+  {
     "name": "run_press_fire",
     "repo": "unique",
     "map_path": "maps/run_press_fire.map",
