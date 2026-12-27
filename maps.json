@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-27T04:40:59.373224+00:00",
+  "updated_at": "2026-12-27T11:39:46.663757+00:00",
   "resolution": "1280x720",
   "types": {
     "ddnet": [
@@ -50,10 +50,10 @@
     ]
   },
   "counts": {
-    "ddnet": 2446,
+    "ddnet": 2447,
     "unique": 646,
     "kog": 1094,
-    "total": 4186
+    "total": 4187
   },
   "maps": {
     "ddnet": [
@@ -8147,6 +8147,15 @@
         "type": "Dummy",
         "difficulty": 5,
         "points": 30
+      },
+      {
+        "name": "Mulberry",
+        "repo": "ddnet",
+        "map_path": "types/dummy/maps/Mulberry.map",
+        "thumbnail_path": "ddnet/Mulberry.png",
+        "type": "Dummy",
+        "difficulty": 2,
+        "points": 15
       },
       {
         "name": "Nalar",

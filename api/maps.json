@@ -8091,6 +8091,15 @@
     "points": 30
   },
   {
+    "name": "Mulberry",
+    "repo": "ddnet",
+    "map_path": "types/dummy/maps/Mulberry.map",
+    "thumbnail_path": "ddnet/Mulberry.png",
+    "type": "Dummy",
+    "difficulty": 2,
+    "points": 15
+  },
+  {
     "name": "Nalar",
     "repo": "ddnet",
     "map_path": "types/dummy/maps/Nalar.map",
