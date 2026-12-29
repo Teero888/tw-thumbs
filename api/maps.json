@@ -11601,6 +11601,15 @@
     "points": 7
   },
   {
+    "name": "Misty",
+    "repo": "ddnet",
+    "map_path": "types/moderate/maps/Misty.map",
+    "thumbnail_path": "ddnet/Misty.png",
+    "type": "Moderate",
+    "difficulty": 1,
+    "points": 7
+  },
+  {
     "name": "MonkeyDream 2",
     "repo": "ddnet",
     "map_path": "types/moderate/maps/MonkeyDream 2.map",

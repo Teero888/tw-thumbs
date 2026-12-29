@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-28T20:40:44.157120+00:00",
+  "updated_at": "2026-12-29T06:11:37.847178+00:00",
   "resolution": "1280x720",
   "types": {
     "ddnet": [
@@ -50,10 +50,10 @@
     ]
   },
   "counts": {
-    "ddnet": 2447,
+    "ddnet": 2448,
     "unique": 646,
     "kog": 1094,
-    "total": 4187
+    "total": 4188
   },
   "maps": {
     "ddnet": [
@@ -11654,6 +11654,15 @@
         "repo": "ddnet",
         "map_path": "types/moderate/maps/Mirage.map",
         "thumbnail_path": "ddnet/Mirage.png",
+        "type": "Moderate",
+        "difficulty": 1,
+        "points": 7
+      },
+      {
+        "name": "Misty",
+        "repo": "ddnet",
+        "map_path": "types/moderate/maps/Misty.map",
+        "thumbnail_path": "ddnet/Misty.png",
         "type": "Moderate",
         "difficulty": 1,
         "points": 7
