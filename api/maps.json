@@ -8496,6 +8496,15 @@
     "points": 20
   },
   {
+    "name": "Silly Scramble",
+    "repo": "ddnet",
+    "map_path": "types/dummy/maps/Silly Scramble.map",
+    "thumbnail_path": "ddnet/Silly Scramble.png",
+    "type": "Dummy",
+    "difficulty": 3,
+    "points": 20
+  },
+  {
     "name": "SkyFly",
     "repo": "ddnet",
     "map_path": "types/dummy/maps/SkyFly.map",

@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-31T05:19:52.613962+00:00",
+  "updated_at": "2026-12-31T17:45:57.226144+00:00",
   "resolution": "1280x720",
   "types": {
     "ddnet": [
@@ -50,10 +50,10 @@
     ]
   },
   "counts": {
-    "ddnet": 2448,
+    "ddnet": 2449,
     "unique": 646,
     "kog": 1094,
-    "total": 4188
+    "total": 4189
   },
   "maps": {
     "ddnet": [
@@ -8549,6 +8549,15 @@
         "repo": "ddnet",
         "map_path": "types/dummy/maps/Scuba.map",
         "thumbnail_path": "ddnet/Scuba.png",
+        "type": "Dummy",
+        "difficulty": 3,
+        "points": 20
+      },
+      {
+        "name": "Silly Scramble",
+        "repo": "ddnet",
+        "map_path": "types/dummy/maps/Silly Scramble.map",
+        "thumbnail_path": "ddnet/Silly Scramble.png",
         "type": "Dummy",
         "difficulty": 3,
         "points": 20
